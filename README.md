@@ -12,8 +12,8 @@ Next.js and JavaScript.
 | Project | What it shows |
 |---|---|
 | [warehouse-cost-audit](https://github.com/DarioM-Cloud/warehouse-cost-audit) | SQL lineage with recursive CTEs, cost rules for unused and stale tables, HTML report (Python, DuckDB) |
-| [oai-pmh-quality-checker](https://github.com/DarioM-Cloud/oai-pmh-quality-checker) | Safe metadata harvesting and quality scoring with a Streamlit UI (Python, XML, pytest) |
-| [api-catalog-portal](https://github.com/DarioM-Cloud/api-catalog-portal) | OpenAPI catalogue with search and import, WCAG 2.2 accessible (Next.js, React, Vitest) |
+| [oai-pmh-quality-checker](https://github.com/DarioM-Cloud/oai-pmh-quality-checker) | Safe metadata harvesting and quality scoring with a Streamlit UI (Python, XML, pytest). [Live demo](https://oai-pmh-quality-checker.streamlit.app/) |
+| [api-catalog-portal](https://github.com/DarioM-Cloud/api-catalog-portal) | OpenAPI catalogue with search and import, WCAG 2.2 accessible (Next.js, React, Vitest). [Live demo](https://api-catalog-portal.vercel.app/) |
 | [claude-code-agent-kit](https://github.com/DarioM-Cloud/claude-code-agent-kit) | Tested sub-agents and hooks for AI-assisted engineering with data protection built in |
 
 Every project has tests and CI, and uses public or synthetic data only.
